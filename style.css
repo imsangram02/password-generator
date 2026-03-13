@@ -1,0 +1,21 @@
+*{
+    text-align: center;
+
+}
+#container{
+    margin-top: 250px;
+    background-color: aliceblue;
+    width: 500px;
+    margin-left: 500px;
+    height: max-content;
+    border: 2px solid black;
+}
+#submit{
+    height: 30px;
+    background-color: azure;
+}
+#reset{
+    height: 30px;
+    background-color: aqua;
+
+}
